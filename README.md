@@ -51,5 +51,4 @@ Every figure and table has notes in the image describing the sample and method.
 
 ## Data citation
 
-Steven Ruggles, Sarah Flood, Matthew Sobek, et al. *IPUMS USA* [dataset]. Minneapolis, MN: IPUMS.
-https://doi.org/10.18128/D010.V16.0 (use the version listed on your extract page).
+Ruggles, S., Flood, S., Sobek, M., Backman, D., Cooper, G., Rivera Drew, J. A., Richards, S., Rogers, R., Schroeder, J., & Williams, K. C. W. (2025). IPUMS USA: Version 16.0 [dataset]. Minneapolis, MN: IPUMS. https://doi.org/10.18128/D010.V16.0
