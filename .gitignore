@@ -1,0 +1,5 @@
+# IPUMS data may not be redistributed; download your own extract (see README)
+Data/*
+!Data/.gitkeep
+.DS_Store
+__pycache__/
